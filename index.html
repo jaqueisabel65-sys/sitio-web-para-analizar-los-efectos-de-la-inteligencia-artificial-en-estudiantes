@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>IA: ¿Herramienta o dependencia?</title>
+<link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🛸 IA</div>
+    <h1>Estudiantes vs. IA: ¿Exploradores o Perdidos en el Espacio? </h1>
+    
+    <div class="menu-icon" onclick="toggleMenu()">☰</div>
+</header>
+
+<!-- Fondo oscuro -->
+<div id="overlay" onclick="toggleMenu()"></div>
+
+<!-- Menú lateral PRO -->
+<nav id="menu">
+    <a href="#inicio">🏠 Inicio</a>
+    <a href="#ia">🤖 ¿Qué es la IA?</a>
+    <a href="#uso">⚠️ Uso excesivo</a>
+    <a href="#consecuencias">📉 Consecuencias</a>
+    <a href="#soluciones">💡 Soluciones</a>
+    <a href="#test">🧠 Test</a>
+    <a href="#chatbot">💬 Chatbot</a>
+</nav>
+<section id="inicio" class="seccion inicio">
+
+<div class="inicio-contenido">
+
+    <div class="inicio-imagen">
+        <img src="ia.jpg" alt="Inteligencia Artificial">
+    </div>
+
+    <div class="reflexion-card">
+
+        <h2>🧠 Zona de Reflexión</h2>
+
+        <p id="frase">
+            La inteligencia artificial puede ayudarte a aprender,
+            pero nunca debe reemplazar tu capacidad de pensar.
+        </p>
+
+        <button onclick="cambiarReflexion()">
+            ✨ Nueva reflexión
+        </button>
+
+    </div>
+
+</div>
+<p>
+    La inteligencia artificial está cambiando nuestras vidas,
+    pero... ¿qué pasa cuando dependemos demasiado de ella?
+</p>
+</section>
+<section id="ia" class="seccion">
+
+    <h2>🤖 ¿Qué es la Inteligencia Artificial?</h2>
+
+    <p class="subtitulo">
+        La inteligencia artificial (IA) es una tecnología que permite a las máquinas aprender,
+        analizar información y tomar decisiones de manera similar a los humanos.
+    </p>
+
+    <div class="contenedor-ia">
+
+        <div class="imagen-seccion">
+            <img src="inteligencia.jpeg" alt="Inteligencia Artificial">
+        </div>
+
+        <div class="contenedor-ia">
+
+    <!-- TARJETAS -->
+    <div class="info-ia">
+
+        <div class="card-ia" onclick="mostrarInfo('dato')">📊 Análisis de datos</div>
+        <div class="card-ia" onclick="mostrarInfo('auto')">⚙ Automatiza tareas</div>
+        <div class="card-ia" onclick="mostrarInfo('info')">🧠 Analiza información</div>
+        <div class="card-ia" onclick="mostrarInfo('humano')">🤖 Simula inteligencia humana</div>
+
+    </div>
+
+    <!-- PANEL DERECHO -->
+    <div class="panel-info" id="panelInfo">
+        <p>Haz clic en una tarjeta para ver más información 🚀</p>
+    </div>
+
+</div>
+
+</div>
+
+    </div>
+
+    <p class="frase-final">
+        🌌 “La inteligencia artificial no reemplaza al humano, lo potencia.”
+    </p>
+
+    <p class="fuente">
+        Fuente: UNESCO, IBM y artículos sobre inteligencia artificial.
+    </p>
+
+</section>
+<section id="uso" class="seccion">
+
+    <h2>⚠ Uso Excesivo de la Inteligencia Artificial</h2>
+
+    <p class="subtitulo">
+        El uso excesivo de la inteligencia artificial puede afectar el desarrollo personal,
+        académico y social de los estudiantes.
+    </p>
+
+    <div class="contenedor-uso">
+
+        <div class="imagen-seccion">
+            <img src="uso.jpeg" alt="Uso excesivo de IA">
+        </div>
+
+        <div class="contenedor-uso">
+
+    <!-- TARJETAS -->
+    <div class="info-uso">
+        <div class="card-uso" onclick="mostrarUso('dep')">📱 Dependencia tecnológica</div>
+        <div class="card-uso" onclick="mostrarUso('critico')">🧠 Menos pensamiento crítico</div>
+        <div class="card-uso" onclick="mostrarUso('tiempo')">⏳ Pérdida de tiempo productivo</div>
+        <div class="card-uso" onclick="mostrarUso('concentracion')">🎯 Problemas de concentración</div>
+    </div>
+
+    <!-- PANEL -->
+    <div class="panel-uso" id="panelUso">
+        <p>Selecciona una tarjeta para ver más información 🚀</p>
+    </div>
+
+</div>
+
+    </div>
+
+    <p class="frase-final">
+        🚀 “La IA es una herramienta poderosa, pero depende de nosotros usarla con equilibrio.”
+    </p>
+
+    <p class="fuente">
+        Fuente: UNESCO, Organización Mundial de la Salud (OMS) y artículos sobre uso responsable de la tecnología.
+    </p>
+
+</section>
+<section id="consecuencias" class="seccion">
+
+    <h2>⚠ Consecuencias del Uso Excesivo de la IA</h2>
+
+    <p class="subtitulo">
+        El uso excesivo de la inteligencia artificial puede afectar nuestra vida diaria.
+    </p>
+
+    <div class="contenedor-consecuencias">
+
+        <div class="imagen-seccion">
+            <img src="consecuencias.jpeg">
+        </div>
+
+        <div class="tarjetas-consecuencias">
+
+            <div class="card-cons">
+                <h3>😰 Estrés</h3>
+                <p>Genera ansiedad y dependencia.</p>
+            </div>
+
+            <div class="card-cons">
+                <h3>💡 Creatividad</h3>
+                <p>Reduce la capacidad de pensar.</p>
+            </div>
+
+            <div class="card-cons">
+                <h3>👥 Social</h3>
+                <p>Menos interacción con personas.</p>
+            </div>
+
+            <div class="card-cons">
+                <h3>🔒 Privacidad</h3>
+                <p>Riesgo en datos personales.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <p class="fuente">
+        Fuente: UNESCO y estudios educativos.
+    </p>
+
+</section>
+<section id="soluciones" class="seccion">
+    <h2>💡 Soluciones para un Uso Responsable de la IA</h2>
+
+<p class="subtitulo">
+    La inteligencia artificial puede ser una gran aliada si se utiliza de manera equilibrada y consciente.
+</p>
+
+<div class="contenedor-soluciones">
+
+    <div class="card-sol">
+        🧠 Usar la IA como apoyo
+        <p>No depender completamente de ella para realizar tareas.</p>
+    </div>
+
+    <div class="card-sol">
+        ⏳ Organizar el tiempo
+        <p>Evitar el uso excesivo y establecer límites.</p>
+    </div>
+
+    <div class="card-sol">
+        📚 Pensar primero
+        <p>Intentar resolver problemas antes de recurrir a la IA.</p>
+    </div>
+
+    <div class="card-sol">
+        👥 Compartir ideas
+        <p>Interactuar con otras personas y no solo con tecnología.</p>
+    </div>
+
+</div>
+
+<p class="frase-final">
+    🚀 “La clave no es dejar de usar la IA, sino aprender a usarla correctamente.”
+</p>
+
+<p class="fuente">
+    Fuente: UNESCO, UNICEF y estudios sobre educación digital responsable.
+</p>
+</section>
+<section id="test" class="seccion">
+    <div class="contenido">
+    <h2>🧠 Test: ¿Qué tan dependiente eres de la IA?</h2>
+    <p class="intro-test">
+        Responde honestamente las 10 preguntas y descubre tu nivel de dependencia.
+    </p>
+
+    <div class="pregunta" data-valor="0">
+        <p>1. ¿Usas IA para resolver la mayoría de tus tareas escolares?</p>
+        <button onclick="responder(this, 1)">Sí</button>
+        <button onclick="responder(this, 0.5)">A veces</button>
+        <button onclick="responder(this, 0)">No</button>
+    </div>
+
+    <div class="pregunta" data-valor="0">
+        <p>2. ¿Te cuesta pensar una respuesta antes de consultar a la IA?</p>
+        <button onclick="responder(this, 1)">Sí</button>
+        <button onclick="responder(this, 0.5)">A veces</button>
+        <button onclick="responder(this, 0)">No</button>
+    </div>
+
+    <div class="pregunta" data-valor="0">
+        <p>3. ¿Copias respuestas sin analizarlas?</p>
+        <button onclick="responder(this, 1)">Sí</button>
+        <button onclick="responder(this, 0.5)">A veces</button>
+        <button onclick="responder(this, 0)">No</button>
+    </div>
+
+    <div class="pregunta" data-valor="0">
+        <p>4. ¿Prefieres preguntar a la IA antes que investigar por tu cuenta?</p>
+        <button onclick="responder(this, 1)">Sí</button>
+        <button onclick="responder(this, 0.5)">A veces</button>
+        <button onclick="responder(this, 0)">No</button>
+    </div>
+
+    <div class="pregunta" data-valor="0">
+        <p>5. ¿Sientes inseguridad cuando no puedes usar IA?</p>
+        <button onclick="responder(this, 1)">Sí</button>
+        <button onclick="responder(this, 0.5)">A veces</button>
+        <button onclick="responder(this, 0)">No</button>
+    </div>
+
+    <div class="pregunta" data-valor="0">
+        <p>6. ¿La IA ha reemplazado parte de tu creatividad?</p>
+        <button onclick="responder(this, 1)">Sí</button>
+        <button onclick="responder(this, 0.5)">A veces</button>
+        <button onclick="responder(this, 0)">No</button>
+    </div>
+
+    <div class="pregunta" data-valor="0">
+        <p>7. ¿Consultas a la IA incluso para preguntas simples?</p>
+        <button onclick="responder(this, 1)">Sí</button>
+        <button onclick="responder(this, 0.5)">A veces</button>
+        <button onclick="responder(this, 0)">No</button>
+    </div>
+
+    <div class="pregunta" data-valor="0">
+        <p>8. ¿Te cuesta estudiar sin apoyo de herramientas inteligentes?</p>
+        <button onclick="responder(this, 1)">Sí</button>
+        <button onclick="responder(this, 0.5)">A veces</button>
+        <button onclick="responder(this, 0)">No</button>
+    </div>
+
+    <div class="pregunta" data-valor="0">
+        <p>9. ¿Sueles confiar en la IA sin verificar la información?</p>
+        <button onclick="responder(this, 1)">Sí</button>
+        <button onclick="responder(this, 0.5)">A veces</button>
+        <button onclick="responder(this, 0)">No</button>
+    </div>
+
+    <div class="pregunta" data-valor="0">
+        <p>10. ¿Crees que la IA ha cambiado tu forma de pensar?</p>
+        <button onclick="responder(this, 1)">Sí</button>
+        <button onclick="responder(this, 0.5)">A veces</button>
+        <button onclick="responder(this, 0)">No</button>
+    </div>
+
+    <h3 id="resultado">Resultado: 0 / 10</h3>
+    <p id="mensaje-test"></p>
+    <p id="recomendacion-test"></p>
+    <button onclick="reiniciarTest()">
+🔄 Reiniciar Test
+</button>
+    </div></section>
+<!-- BOTÓN -->
+<div class="chat-toggle" onclick="toggleChat()">💬</div>
+
+<!-- CHAT -->
+<div class="chatbot" id="chatbot">
+
+    <div class="chat-header">🤖 Tu asistente</div>
+
+    <div class="chat-body" id="chatBody"></div>
+
+    <div class="chat-input">
+        <input type="text" id="chatInput" placeholder="Escribe algo...">
+        <button onclick="responderChat()">➤</button>
+    </div>
+<button onclick="reiniciarChat()">
+🗑️ Nuevo Chat
+</button>
+</div>
+</body>
+<script>
+function toggleMenu() {
+    var menu = document.getElementById("menu");
+    menu.classList.toggle("activo");
+}
+
+document.querySelectorAll("#menu a").forEach(link => {
+    link.addEventListener("click", function() {
+        document.getElementById("menu").classList.remove("activo");
+    });
+});
+let puntos = 0;
+
+function responder(boton, valor) {
+    let pregunta = boton.parentElement;
+    let valorAnterior = parseFloat(pregunta.getAttribute("data-valor"));
+
+    // quitar el valor anterior
+    puntos -= valorAnterior;
+
+    // guardar nuevo valor
+    pregunta.setAttribute("data-valor", valor);
+
+    // sumar nuevo valor
+    puntos += valor;
+
+    // quitar activo de botones de esa pregunta
+    let botones = pregunta.querySelectorAll("button");
+    botones.forEach(btn => btn.classList.remove("activo"));
+
+    // activar solo el seleccionado
+    boton.classList.add("activo");
+
+    document.getElementById("resultado").innerText =
+        "Resultado: " + puntos + " / 10";
+
+    let mensaje = "";
+let recomendacion = "";
+
+if (puntos <= 3) {
+    mensaje = "🟢 Nivel Cósmico: Explorador Inteligente";
+    recomendacion = "🚀 ¡Increíble! Navegas por el universo de la IA con equilibrio. Usas la tecnología como copiloto, pero tu mente sigue siendo la verdadera comandante estelar. ✨🪐";
+} else if (puntos <= 7) {
+    mensaje = "🟡 Nivel Galáctico: Viajero en Riesgo";
+    recomendacion = "🌠 Vas por buen camino, pero cuidado astronauta: tu nave mental está empezando a depender demasiado del piloto automático de la IA. Intenta activar más tu creatividad y pensamiento propio. 💡🚀";
+} else {
+    mensaje = "🔴 Nivel Espacial: Dependencia Interestelar";
+    recomendacion = "🛸 ¡Alerta en la galaxia! Tu cerebro está dejando que la IA controle demasiadas misiones. Es momento de recuperar el mando, entrenar tu pensamiento crítico y volver a brillar con tu propio universo de ideas. 🌌✨";
+}
+
+document.getElementById("mensaje-test").innerText = mensaje;
+document.getElementById("recomendacion-test").innerText = recomendacion;
+}
+</script>
+<script>
+function mostrarInfo(tipo){
+
+    let panel = document.getElementById("panelInfo");
+
+    if(tipo === "dato"){
+        panel.innerHTML = `
+        <h3>📊 Análisis de datos</h3>
+        <p>La inteligencia artificial puede procesar enormes cantidades de información en segundos. 
+        Esto permite encontrar patrones, tendencias y relaciones que los humanos tardarían mucho más en detectar. 
+        Gracias a esto, se utiliza en áreas como educación, medicina y redes sociales.</p>`;
+    }
+
+    else if(tipo === "auto"){
+        panel.innerHTML = `
+        <h3>⚙ Automatiza tareas</h3>
+        <p>La IA puede realizar tareas repetitivas automáticamente, como responder mensajes, organizar información 
+        o corregir trabajos. Esto ahorra tiempo, pero también puede generar dependencia si se usa en exceso.</p>`;
+    }
+
+    else if(tipo === "info"){
+        panel.innerHTML = `
+        <h3>🧠 Analiza información</h3>
+        <p>La IA no solo guarda datos, también los interpreta para generar resultados útiles, como recomendaciones, 
+        predicciones o respuestas. Esto ayuda en la toma de decisiones, pero es importante analizar también por cuenta propia.</p>`;
+    }
+
+    else if(tipo === "humano"){
+        panel.innerHTML = `
+        <h3>🤖 Simula inteligencia humana</h3>
+        <p>La inteligencia artificial puede imitar comportamientos humanos como conversar, aprender o tomar decisiones. 
+        Aunque parece inteligente, no tiene emociones ni conciencia, por lo que siempre debe ser usada con criterio.</p>`;
+    }
+panel.style.opacity = "1";
+panel.style.transform = "translateX(0)";
+}
+function mostrarUso(tipo){
+
+    let panel = document.getElementById("panelUso");
+
+    if(tipo === "dep"){
+        panel.innerHTML = `
+        <h3>📱 Dependencia tecnológica</h3>
+        <p>El uso excesivo de la IA puede hacer que las personas dependan demasiado de ella, 
+        dejando de intentar resolver problemas por sí mismas.</p>`;
+    }
+
+    else if(tipo === "critico"){
+        panel.innerHTML = `
+        <h3>🧠 Menos pensamiento crítico</h3>
+        <p>Cuando la IA responde todo, se reduce la capacidad de analizar, cuestionar y reflexionar por cuenta propia.</p>`;
+    }
+
+    else if(tipo === "tiempo"){
+        panel.innerHTML = `
+        <h3>⏳ Pérdida de tiempo productivo</h3>
+        <p>El uso constante de herramientas digitales puede distraer y hacer que se pierda tiempo en actividades poco productivas.</p>`;
+    }
+
+    else if(tipo === "concentracion"){
+        panel.innerHTML = `
+        <h3>🎯 Problemas de concentración</h3>
+        <p>El uso excesivo de tecnología puede disminuir la capacidad de concentrarse durante largos periodos de tiempo.</p>`;
+    }
+
+    // animación (igual que IA)
+    panel.style.opacity = "1";
+    panel.style.transform = "translateX(0)";
+}
+let estadoUsuario = {
+    usoIA: null
+};
+// abrir/cerrar
+function toggleChat(){
+    let chat = document.getElementById("chatbot");
+    chat.style.display = (chat.style.display === "block") ? "none" : "block";
+}
+
+// efecto escribiendo
+function escribirMensaje(texto){
+
+    let chat = document.getElementById("chatBody");
+
+    let typing = document.createElement("p");
+    typing.innerHTML = "<b>Bot:</b> escribiendo...";
+    chat.appendChild(typing);
+    chat.scrollTop = chat.scrollHeight;
+
+    setTimeout(() => {
+        typing.innerHTML = "<b>Bot:</b> " + texto;
+        chat.scrollTop = chat.scrollHeight;
+    }, 800);
+}
+
+// botones dentro del chat
+function mostrarBotones(){
+
+    let chat = document.getElementById("chatBody");
+
+    chat.innerHTML += `
+    <div class="chat-opciones">
+        <button onclick="quickReply('ia')">🧠 IA</button>
+        <button onclick="quickReply('uso')">⚠ Uso</button>
+        <button onclick="quickReply('emocional')">💔 Emocional</button>
+        <button onclick="quickReply('consejos')">💡 Consejos</button>
+        <button onclick="quickReply('resumen')">📚 Resumen</button>
+        <button onclick="quickReply('mapa')">🧠 Mapa</button>
+    </div>
+    `;
+
+    chat.scrollTop = chat.scrollHeight;
+}
+
+// botón rápido
+function quickReply(texto){
+    document.getElementById("chatInput").value = texto;
+    responderChat();
+}
+
+// Función para elegir respuesta al azar (es mejor ponerla afuera)
+function random(arr){
+    return arr[Math.floor(Math.random() * arr.length)];
+}
+
+// responder PRO
+function responderChat(){
+
+    let input = document.getElementById("chatInput").value.toLowerCase();
+    let chat = document.getElementById("chatBody");
+
+    let respuesta = "";
+
+   if(input.includes("hola") ||
+   input.includes("holi") ||
+   input.includes("buenas") ||
+   input.includes("hey")){
+
+        respuesta = random([
+            "👋 ¡Hola! ¿Cómo estás? ¿En qué te ayudo hoy?",
+            "🤖 ¡Hola! Soy tu asistente. ¿Qué te gustaría saber?",
+            "😊 ¡Buenas! Cuéntame, ¿qué quieres aprender hoy?"
+        ]);
+}
+
+else if(input.includes("ia")){
+
+        respuesta = random([
+            "🤖 La IA puede ayudarte… pero no debe reemplazarte.",
+            "🧠 Úsala para aprender, no para copiar.",
+            "💡 Es una herramienta, no tu cerebro."
+        ]);
+    }
+
+    else if(input.includes("uso")){
+        respuesta = random([
+            "⚠ Usarla mucho puede hacerte dependiente 😬",
+            "💭 Si la usas para todo… ¿estás aprendiendo?",
+            "📉 Puede afectar tu pensamiento crítico."
+        ]);
+    }
+
+    else if(input.includes("emocional")){
+        respuesta = random([
+            "💔 Puede hacerte sentir inseguro sin la IA.",
+            "😟 Puedes perder confianza en ti.",
+            "💡 Tú puedes más de lo que crees."
+        ]);
+    }
+
+   else if(input.includes("uso") || input.includes("mucho") || input.includes("siempre")){
+    
+    estadoUsuario.usoIA = "alto";
+
+    respuesta = random([
+        "⚠ Oye… usar mucho la IA puede hacerte dependiente 😬",
+        "💭 Si la usas siempre… ¿realmente estás aprendiendo?",
+        "📉 Puede afectar tu forma de pensar sin darte cuenta."
+    ]);
+}
+else if(input.includes("resumen")){
+    respuesta = random([
+        "📚 Hazlo así: lee, saca ideas principales y escribe con tus palabras.",
+        "💡 No copies el resumen… intenta hacerlo tú primero.",
+        "🧠 Resume solo lo importante."
+    ]);
+}
+
+else if(input.includes("mapa")){
+    respuesta = random([
+        "🧠 Usa palabras clave y conecta ideas.",
+        "📌 Hazlo simple, no lo llenes de texto.",
+        "💡 Un mapa conceptual debe ser claro."
+    ]);
+}
+   else{
+    respuesta = random([
+        "👋 Hola, ¿cómo estás? ¿En qué puedo ayudarte hoy?",
+        "😊 Estoy aquí para ayudarte. Puedes preguntarme sobre IA, emociones, estudio o consejos.",
+        "💙 Cuéntame, ¿qué te preocupa o qué quieres aprender?",
+        "🤖 ¡Hola! Soy tu asistente sobre el uso responsable de la IA. ¿Qué te gustaría saber?",
+        "🌟 Puedes preguntarme sobre dependencia tecnológica, emociones, concentración o estudio."
+    ]);
+}
+
+    chat.innerHTML += `<p><b>Tú:</b> ${input}</p>`;
+
+    escribirMensaje(respuesta);
+
+    setTimeout(() => {
+        escribirMensaje("¿Quieres seguir o ver otra opción? 👀");
+        mostrarBotones();
+    }, 1200);
+
+    document.getElementById("chatInput").value = "";
+    chat.scrollTop = chat.scrollHeight;
+}
+if(estadoUsuario.usoIA === "alto"){
+    setTimeout(() => {
+        escribirMensaje("💬 Te digo algo con confianza… intenta hacer aunque sea una parte sin IA.");
+    }, 2000);
+}
+// mensaje inicial
+window.onload = function(){
+    escribirMensaje("👋 Hola… soy tu asistente. ¿En qué puedo ayudarte?");
+    mostrarBotones();
+}
+let reflexiones = [
+
+"La inteligencia artificial puede ayudarte a aprender, pero nunca debe reemplazar tu capacidad de pensar.",
+
+"Antes de pedir una respuesta a la IA, intenta resolver el problema por ti mismo.",
+
+"El conocimiento verdadero nace cuando comprendes una idea, no cuando solo copias una respuesta.",
+
+"La IA es una herramienta poderosa, pero tu creatividad sigue siendo irremplazable.",
+
+"Pregúntate: ¿estoy aprendiendo o solo obteniendo respuestas rápidas?",
+
+"Aprender requiere esfuerzo. La IA puede ayudarte, pero no debe hacer todo por ti.",
+
+"Tu pensamiento crítico es más valioso que cualquier respuesta automática.",
+
+"Las mejores ideas nacen de tu mente, no de una pantalla.",
+
+"Equivocarte es parte del aprendizaje. No tengas miedo de intentarlo por tu cuenta."
+
+];
+
+function cambiarReflexion(){
+
+    let numero = Math.floor(Math.random() * reflexiones.length);
+
+    document.getElementById("frase").innerText =
+    reflexiones[numero];
+
+}
+function reiniciarTest(){
+
+    puntos = 0;
+
+    document.getElementById("resultado").innerText =
+    "Resultado: 0 / 10";
+
+    document.getElementById("mensaje-test").innerText = "";
+
+    document.getElementById("recomendacion-test").innerText = "";
+
+    document.querySelectorAll(".pregunta").forEach(pregunta => {
+
+        pregunta.setAttribute("data-valor", 0);
+
+        pregunta.querySelectorAll("button").forEach(btn => {
+            btn.classList.remove("activo");
+        });
+
+    });
+
+}
+function reiniciarChat(){
+
+    document.getElementById("chatBody").innerHTML = "";
+
+    document.getElementById("chatInput").value = "";
+
+}
+</script>
+
+</body>
+</html>
